@@ -1,0 +1,539 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.first{
+    background-color: rgb(46, 0, 0);
+    color: white;
+    display: flex;
+    height: 40px;
+    align-items: center;
+}
+
+.first ol{
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    justify-content: flex-start;
+    list-style: none;
+}
+
+.first li{
+    padding-left: 50px;
+}
+
+.icon{
+    padding-left: 840px;
+}
+
+.icon i{
+    color: white;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+header{
+    padding: 25px 30px;
+    display: flex;
+}
+
+header .nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding-top: 5px;
+}
+
+.nav{
+    margin-left: 50px;
+}
+
+.nav ul li{
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    margin: 0px 20px;
+}
+
+.nav ul li a{
+    color: #2D0000;
+    font-weight: 400;
+    padding: 10px 7px;
+    display: block;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.right{
+    display: flex;
+    font-size: 16px;
+    padding-left: 200px;
+}
+
+.right .app{
+    border: 1px solid rgb(180, 0, 0);
+    padding: 13px 20px;
+    cursor: pointer;
+    color: rgb(180, 0, 0);
+}
+
+.call-us{
+    display: flex;
+    padding-top: 15px;
+    padding-left: 20px;
+}
+
+.right .call{
+    font-size: 18px;
+}
+
+.nav ul li a:hover{
+    text-decoration: underline;
+    color: rgb(180, 0, 0);
+}
+
+.right .app:hover{
+    color: white;
+    background-color: rgb(180, 0, 0);
+}
+
+/* section-1 */
+
+main img{
+    height: 700px;
+    width: 1518px;
+    position: relative;
+    display: inline-block;
+    opacity: 0.8;
+}
+
+.con{
+    position: absolute;
+    box-shadow: -10px 0 20px rgba(148, 147, 147, 0.5);
+    color: white;
+    font-weight: 100;
+    top: 300px;
+    height: 353px;
+    width: 636px;
+    margin-left: 100px;
+    padding: 20px;
+    background-color: rgb(51, 51, 51);
+}
+
+.con h1{
+    font-size: 70px;
+    font-family: Baskervville, serif;
+    line-height: 84px;
+    font-weight: 400;
+}
+
+.con p{
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 33px;
+    padding-top: 20px;
+}
+
+button{
+    margin-top: 30px;
+    height: 55px;
+    width: 200px;
+    font-size: 16px;
+    background-color: rgb(180, 0, 0);
+    color: white;
+    border: none;
+}
+
+.second{
+    margin: 120px 120px 120px 220px;
+    display: flex;
+}
+
+.img-cap{
+    position: absolute;
+    width: 180px;
+    height: 150px;
+    background: #B40000;
+    text-align: center;
+    padding: 8px;
+    top: 1480px;
+    left: 510px;
+}
+
+.img-cap span{
+    font-size: 76px;
+    line-height: 76px;
+    color: white;
+    font-weight: 900;
+}
+
+.img-cap p{
+    font-size: 18px;
+    line-height: 25px;
+    font-weight: 400;
+    color: white;
+    width: 100px;
+    padding-left: 40px;
+}
+
+.con-2{
+    height: 400px;
+    width: 500px;
+    margin-left: 180px;
+    padding-top: 60px;
+}
+
+.con-2 h2{
+    font-family: Baskervville, serif;
+    font-size: 46px;
+    font-weight: 400;
+    padding-bottom: 30px;
+}
+
+.con-2 h3{
+    font-family: Baskervville, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 34px;
+    padding-bottom: 30px;
+}
+
+.con-2 p,span{
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 300;
+    padding-bottom: 30px;
+}
+
+.con-2 img{
+    position: absolute;
+    top: 1520px;
+    left: 840px;
+}
+
+/* section-2 */
+
+.area{
+    background-color: #F8F4F4;
+    height: 800px;
+    width: 100%;
+    padding-top: 120px;
+}
+
+.title h2{
+    font-family: Baskervville, serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 64px;
+    text-align: center;
+}
+
+.rows{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 60px;
+    width: 1000px;
+    padding-left: 100px;
+}
+
+.row{
+    background-color: white;
+    height: 240px;
+    width: 380px;
+    text-align: center;
+    padding: 22px;
+    margin: 5px;
+}
+
+.row img{
+    height: 80px;
+    width: 80px;
+    padding-top: 10px;
+}
+
+.row h5{
+    font-size: 24px;
+    line-height: 34px;
+    font-weight: 400;
+    padding-top: 10px;
+    color: #2D0000;
+}
+
+.row p{
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 32px;
+    color: #66816A;
+    padding-top: 10px;
+}
+
+.form{
+    position: absolute;
+    left: 1000px;
+    background-color: #B40000;
+    height: 550px;
+    width: 380px;
+    border-radius: 0px 140px 0px 0px;
+    padding-top: 50px;
+    padding-left: 40px;
+    color: white;
+}
+
+.form h2{
+    font-family: Baskervville, serif;
+    font-size: 38px;
+    line-height: 53px;
+    font-weight: 600;
+}
+
+.form p{
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 25px;
+    padding-top: 15px;
+}
+
+.form button{
+    background-color: #FF6F00;
+    font-family: Baskervville, serif;
+}
+
+form{
+    padding-top: 30px;
+}
+
+form input{
+    height: 50px;
+    width: 300px;
+    background-color: #B40000;
+    border: 1px solid #f8e2d1;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+form textarea{
+    background-color: #B40000;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    border: 1px solid #f8e2d1;
+}
+
+::placeholder{
+    color: white;
+    padding-left: 12px;
+}
+
+/* section-3 */
+
+.content{
+    text-align: center;
+    height: 300px;
+    width: 740px;
+    padding: 80px 0px;
+    margin: 0px 400px;
+}
+
+.content h2{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: rgb(180, 0, 0);
+}
+
+.content p{
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 38px;
+    color: rgb(45, 0, 0);
+    padding-top: 20px;
+}
+
+.content .gray{
+    font-size: 18px;
+    font-weight: 300;
+    color: rgb(107, 90, 90);
+    line-height: 29px;
+}
+
+.line{
+    background: rgb(141, 141, 141);
+    height: 1px;
+}
+
+.logo-com{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px;
+}
+
+/* section-4 */
+
+.client img{
+    height: 440px;
+    width: 100%;
+}
+
+.client-con{
+    position: absolute;
+    left: 730px;
+    top: 3330px;
+    color: white;
+    width: 460px;
+}
+
+.client-con h2{
+    font-family: Baskervville, serif;
+    font-size: 46px;
+    font-weight: 400;
+    line-height: 55px;
+}
+
+.client-con p{
+    font-size: 26px;
+    line-height: 38px;
+    font-weight: 400;
+    padding-top: 30px;
+}
+
+.client-img{
+    padding-top: 35px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.client-img span{
+    position: absolute;
+    padding-left: 25px;
+    font-size: 18px;
+    line-height: 27px;
+}
+
+.client-img p{
+    position: absolute;
+    font-size: 16px;
+    line-height: 24px;
+    top: 230px;
+    padding-left: 80px;
+}
+
+/* section-5 */
+
+.news{
+    margin-top: 100px;
+    text-align: center;
+}
+
+.news h1{
+    font-size: 46px;
+    font-family: Baskervville, serif;
+    font-weight: 400;
+    line-height: 64px;
+    color: #2D0000;
+}
+
+.news p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 27px;
+    color: rgb(107, 90, 90);
+    width: 560px;
+    padding: 30px 460px 60px 460px;
+}
+
+.news-img img{
+    height: 300px;
+    width: 450px;
+}
+
+.news-img{
+    margin: 20px;
+}
+
+.tax-info{
+    margin: 0px 270px;
+    display: flex;
+}
+
+.tax{
+    height: 250px;
+    width: 300px;
+    position: absolute;
+    top: 4260px;
+    background-color: white;
+    margin-left: 110px;
+    padding: 20px;
+}
+
+.tax span{
+    font-size: 16px;
+    line-height: 13px;
+    color: rgb(180, 0, 0);
+    font-weight: 400;
+    padding-top: 20px;
+}
+
+.tax h3{
+    font-family: Baskervville, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+    padding-top: 15px;
+}
+
+.tax h3:hover{
+    color: rgb(180, 0, 0);
+}
+
+.tax .tax-p{
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    color: rgb(107, 90, 90);
+    padding-top: 15px;
+}
+
+.read{
+    color: rgb(180, 0, 0);
+    text-decoration: underline;
+    padding-top: 15px;
+}
+
+/* footer */
+
+footer{
+    background-color: #2D0000;
+    color: white;
+    position: absolute;
+    top: 4590px;
+    height: 320px;
+    width: 100%;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.f-logo p{
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 300;
+    width: 850px;
+    margin: 30px 330px;
+}
+
+footer .line{
+    margin: 15px;
+}
+
+.copy{
+    color: #AC9191;
+    padding-top: 20px;
+}
+
